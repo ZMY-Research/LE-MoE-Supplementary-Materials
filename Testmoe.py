@@ -500,8 +500,8 @@ def save_summary(checkpoint_path, run_name, summary):
                     WEATHER,
                     metric,
                     unit,
-                    "NA" if mean is None else f"{mean:.6f}",
-                    "NA" if sd is None else f"{sd:.6f}",
+                    "NA" if mean is None else f"{mean:.2f}",
+                    "NA" if sd is None else f"{sd:.2f}",
                 ])
         os.replace(temporary, destination)
     finally:

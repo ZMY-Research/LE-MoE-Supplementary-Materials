@@ -14,7 +14,7 @@ from MOE import Feature
 
 
 SCENARIO = "I"
-WEATHER = "Heavy Rain"
+WEATHER = "Clear Day"
 SPEED_EPSILON = 1e-6
 CURRENT_ROLES = ("current_front", "current_rear")
 TARGET_ROLES = ("target_front", "target_rear")
@@ -484,9 +484,9 @@ def evaluate_seed(checkpoint, seed):
 
 def save_summary(checkpoint_path, run_name, summary):
     if checkpoint_path.is_dir():
-        destination = checkpoint_path / "le_moe_scenario_I_heavy_rain.csv"
+        destination = checkpoint_path / "le_moe_scenario_I_clear_day.csv"
     else:
-        destination = checkpoint_path.with_name(checkpoint_path.stem + "_scenario_I_heavy_rain.csv")
+        destination = checkpoint_path.with_name(checkpoint_path.stem + "_scenario_I_clear_day.csv")
     temporary = destination.with_suffix(".csv.tmp")
     try:
         with temporary.open("w", encoding="utf-8-sig", newline="") as stream:
